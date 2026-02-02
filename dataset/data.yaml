@@ -1,0 +1,12 @@
+path: D:/ProjectDetect/live_captioning-main/live_captioning-main/dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: pen
+  1: smart phone
+  2: notebook
+  3: earbud
+  4: idcard
+  5: bottle
